@@ -1,0 +1,35 @@
+.monaco-workbench .part.editor>.content .tabs-container .tab {
+    border-radius: 8px !important;
+    margin-right: 3px !important;
+}
+
+/* Removes the bottom accent/under-line border from all tabs */
+.monaco-workbench .part.editor > .content .tabs-container .tab .tab-border-bottom-container {
+    display: none !important;
+}
+
+/* Safety backup: Removes any leftover standard bottom borders on the tab wrapper */
+.monaco-workbench .part.editor > .content .tabs-container .tab {
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+/* Hides the small VS Code logo in the top left title bar */
+.monaco-workbench .part.titlebar > .titlebar-container > .titlebar-left > .window-appicon:not(.codicon) {
+    display: none !important;
+}
+
+/* Hides the three-dots 'More Actions' button across the UI */
+.monaco-workbench .action-label.codicon-more,
+.monaco-workbench .action-label.codicon-view-more {
+    display: none !important;
+}
+
+/* Optional: Targets the specific title actions container to ensure it stays hidden */
+.monaco-workbench .title-actions .action-item a[title*="More Actions"],
+.monaco-workbench .title-actions .action-item a[aria-label*="More Actions"] {
+    display: none !important;
+}
+
+
+
